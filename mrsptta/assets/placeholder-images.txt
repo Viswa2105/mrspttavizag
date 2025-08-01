@@ -1,0 +1,110 @@
+# MRSP Table Tennis Academy - Required Images
+
+This file lists all the images needed for the website. Please replace the placeholder images with actual photos of the academy.
+
+## 📁 Image Requirements
+
+### Main Images (Root of assets folder)
+- `logo.png` - Academy logo (200x200px, PNG with transparency)
+- `favicon.ico` - Website favicon (32x32px)
+- `hero-table-tennis.jpg` - Hero section image (1200x800px, high quality)
+- `academy-facility.jpg` - About section facility image (800x600px)
+- `coach-1.jpg` - Head Coach Rajesh Kumar (400x500px, professional photo)
+- `coach-2.jpg` - Senior Coach Priya Sharma (400x500px, professional photo)
+- `coach-3.jpg` - Junior Coach Amit Patel (400x500px, professional photo)
+- `student-1.jpg` - Student testimonial photo (100x100px, circular)
+- `student-2.jpg` - Student testimonial photo (100x100px, circular)
+- `parent-1.jpg` - Parent testimonial photo (100x100px, circular)
+
+### Gallery Images (assets/gallery/ folder)
+Create the following structure:
+```
+assets/gallery/
+├── training-1.jpg     # Beginner training session
+├── training-2.jpg     # Advanced coaching
+├── training-3.jpg     # Footwork training
+├── tournament-1.jpg   # State championship
+├── tournament-2.jpg   # District tournament
+├── tournament-3.jpg   # Inter-school competition
+├── facility-1.jpg     # Main training hall
+├── facility-2.jpg     # Equipment room
+├── facility-3.jpg     # Fitness area
+├── achievement-1.jpg  # Trophy collection
+├── achievement-2.jpg  # Championship winners
+└── achievement-3.jpg  # Certificate ceremony
+```
+
+## 🖼️ Image Specifications
+
+### Format & Quality
+- **Format**: JPG for photos, PNG for logos/icons
+- **Quality**: High resolution (minimum 72 DPI for web)
+- **Optimization**: Compress for web (file size under 500KB each)
+
+### Dimensions
+- **Hero Image**: 1200x800px
+- **Coach Photos**: 400x500px (portrait)
+- **Facility Photos**: 800x600px (landscape)
+- **Gallery Images**: 600x400px (landscape)
+- **Testimonial Photos**: 100x100px (square, will be cropped to circle)
+- **Logo**: 200x200px (square)
+
+### Content Guidelines
+- **Professional Quality**: Clear, well-lit photos
+- **Diverse Representation**: Include students of different ages
+- **Action Shots**: Show actual table tennis training
+- **Facility Photos**: Clean, organized spaces
+- **Achievement Photos**: Trophies, certificates, winning moments
+
+## 📸 Photography Tips
+
+### For Training Photos:
+- Capture students in action
+- Show proper technique
+- Include coach-student interaction
+- Natural lighting preferred
+
+### For Facility Photos:
+- Clean, organized spaces
+- Show all equipment
+- Good lighting
+- Professional appearance
+
+### For Achievement Photos:
+- Clear trophy/certificate shots
+- Students with achievements
+- Celebration moments
+- Professional presentation
+
+## 🔄 Image Replacement Process
+
+1. **Prepare Images**: Resize and optimize all images
+2. **Rename**: Use exact filenames listed above
+3. **Upload**: Replace placeholder images in assets folder
+4. **Test**: Check website to ensure images display correctly
+5. **Optimize**: Further compress if needed for faster loading
+
+## ⚠️ Important Notes
+
+- **Copyright**: Ensure you have rights to use all images
+- **Consent**: Get permission from students/parents for photos
+- **Quality**: Use high-quality images for professional appearance
+- **Consistency**: Maintain consistent style and lighting
+- **Backup**: Keep original high-resolution copies
+
+## 🎯 Recommended Image Sources
+
+- **Professional Photographer**: Best quality and consistency
+- **Academy Events**: Capture real training and tournaments
+- **Student Achievements**: Document success stories
+- **Facility Tours**: Show all areas of the academy
+
+## 📞 Support
+
+For questions about image requirements or optimization:
+- Email: info@mrsptta.com
+- Phone: +91 98765 43210
+
+---
+
+**Note**: All images should reflect the professional standards and excellence of MRSP Table Tennis Academy. 
